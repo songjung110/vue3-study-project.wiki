@@ -12,3 +12,11 @@ window.d3 = require("d3")
 
 
 * * *
+
+
+페이지 구조 (컨벤션)에 대한 고민
+- 공통 컴포넌트 
+> 재사용성이 다분할 경우 
+- 페이지 컴포넌트(섹션 컨텐츠)
+> 'view's / 'pageName' -- pageVue.Vue / 'content' -- content명Vue 파일 
+'' 는 폴더 
